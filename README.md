@@ -16,6 +16,9 @@ The table shows the last 7 days, newest first. The full history is in [`weather.
 
 | Date | City | Conditions | Morning | High / Low | Rain chance | Max wind | Humidity | Sunrise / Sunset |
 |------|------|------------|---------|------------|-------------|----------|----------|------------------|
+| 2026-12-14 | Appleton, WI | Overcast | 21°F (feels 15°) | 33° / 20° | 1% | 6 mph | 81% | 07:21 / 16:15 |
+| 2026-12-14 | Chicago, IL | Snow | 33°F (feels 26°) | 40° / 31° | 46% | 14 mph | 68% | 07:10 / 16:20 |
+| 2026-12-14 | Denver, CO | Overcast | 27°F (feels 19°) | 37° / 24° | 1% | 11 mph | 35% | 07:13 / 16:36 |
 | 2026-12-13 | Appleton, WI | Overcast | 30°F (feels 21°) | 38° / 26° | 0% | 18 mph | 71% | 07:20 / 16:14 |
 | 2026-12-13 | Chicago, IL | Overcast | 32°F (feels 25°) | 42° / 31° | 22% | 14 mph | 86% | 07:09 / 16:19 |
 | 2026-12-13 | Denver, CO | Overcast | 22°F (feels 13°) | 36° / 19° | 1% | 9 mph | 41% | 07:12 / 16:35 |
@@ -34,6 +37,3 @@ The table shows the last 7 days, newest first. The full history is in [`weather.
 | 2026-12-08 | Appleton, WI | Clear | 30°F (feels 23°) | 41° / 28° | 0% | 9 mph | 90% | 07:16 / 16:14 |
 | 2026-12-08 | Chicago, IL | Overcast | 32°F (feels 23°) | 43° / 32° | 0% | 12 mph | 81% | 07:05 / 16:19 |
 | 2026-12-08 | Denver, CO | Clear | 18°F (feels 9°) | 38° / 18° | 0% | 7 mph | 64% | 07:08 / 16:35 |
-| 2026-12-07 | Appleton, WI | Overcast | 31°F (feels 21°) | 37° / 31° | 0% | 15 mph | 70% | 07:15 / 16:14 |
-| 2026-12-07 | Chicago, IL | Overcast | 31°F (feels 23°) | 39° / 31° | 0% | 18 mph | 79% | 07:04 / 16:19 |
-| 2026-12-07 | Denver, CO | Overcast | 18°F (feels 10°) | 40° / 18° | 0% | 7 mph | 72% | 07:07 / 16:35 |
